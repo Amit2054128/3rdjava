@@ -5,7 +5,7 @@ public class Construct {
       int  result = l * b;
         System.out.println(result);
     }
-    kdjkbasbd
+
 
 
     public static void main(String[] args) {
